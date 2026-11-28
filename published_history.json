@@ -122,9 +122,19 @@
     "idx_45026",
     "idx_45022",
     "idx_45029",
-    "idx_45028"
+    "idx_45028",
+    "idx_45020"
   ],
   "posts": [
+    {
+      "post_id": 418,
+      "news_id": "idx_45020",
+      "title": "겨울철 타이어 안전관리 요령과 필수 장착 이유 (한국타이어 타이어보이 가이드)",
+      "slug": "winter-tire-safety-management-guide-hankook-tire",
+      "url": "https://car.shop-danawa.co.kr/?p=418",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45020",
+      "published_at": "2026-11-28 17:16:38"
+    },
     {
       "post_id": 417,
       "news_id": "idx_45028",
