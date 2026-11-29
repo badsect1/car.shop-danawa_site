@@ -123,9 +123,19 @@
     "idx_45022",
     "idx_45029",
     "idx_45028",
-    "idx_45020"
+    "idx_45020",
+    "idx_45036"
   ],
   "posts": [
+    {
+      "post_id": 419,
+      "news_id": "idx_45036",
+      "title": "BYD 플래그십 MPV 웨일(Whale) 세계 최초 공개, 9분 만에 충전 완료되는 괴물 성능의 패밀리 전기차",
+      "slug": "byd-whale-mpv-world-premiere-guangzhou-auto-show",
+      "url": "https://car.shop-danawa.co.kr/?p=419",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45036",
+      "published_at": "2026-11-29 04:40:55"
+    },
     {
       "post_id": 418,
       "news_id": "idx_45020",
