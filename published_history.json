@@ -124,9 +124,19 @@
     "idx_45029",
     "idx_45028",
     "idx_45020",
-    "idx_45036"
+    "idx_45036",
+    "idx_45034"
   ],
   "posts": [
+    {
+      "post_id": 420,
+      "news_id": "idx_45034",
+      "title": "현대차, 2026 광저우서 소형 전기 SUV '머큐리 콘셉트' 세계 최초 공개… 2027년 아이오닉 M 출시 예고",
+      "slug": "hyundai-mercury-concept-guangzhou-2026",
+      "url": "https://car.shop-danawa.co.kr/?p=420",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45034",
+      "published_at": "2026-11-29 17:19:15"
+    },
     {
       "post_id": 419,
       "news_id": "idx_45036",
