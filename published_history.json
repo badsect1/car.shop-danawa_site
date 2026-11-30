@@ -125,9 +125,19 @@
     "idx_45028",
     "idx_45020",
     "idx_45036",
-    "idx_45034"
+    "idx_45034",
+    "idx_602559"
   ],
   "posts": [
+    {
+      "post_id": 421,
+      "news_id": "idx_602559",
+      "title": "SK텔레콤 12월 5G SA(단독모드) 상용화, LTE망 의존 끝내고 차세대 통신 시동",
+      "slug": "skt-5g-sa-commercialization-december",
+      "url": "https://car.shop-danawa.co.kr/?p=421",
+      "original_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602559",
+      "published_at": "2026-11-30 05:12:52"
+    },
     {
       "post_id": 420,
       "news_id": "idx_45034",
