@@ -127,9 +127,19 @@
     "idx_45036",
     "idx_45034",
     "idx_602559",
-    "idx_45047"
+    "idx_45047",
+    "idx_45060"
   ],
   "posts": [
+    {
+      "post_id": 423,
+      "news_id": "idx_45060",
+      "title": "KGM 렉스턴 PHEV 외장 디자인 및 스펙 전격 공개: 전기차와 하이브리드의 장점을 품다",
+      "slug": "kgm-rexton-phev-exterior-design-specs-revealed",
+      "url": "https://car.shop-danawa.co.kr/?p=423",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45060",
+      "published_at": "2026-12-01 13:07:56"
+    },
     {
       "post_id": 422,
       "news_id": "idx_45047",
