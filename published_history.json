@@ -129,9 +129,19 @@
     "idx_602559",
     "idx_45047",
     "idx_45060",
-    "news_ba424a231a13"
+    "news_ba424a231a13",
+    "idx_45082"
   ],
   "posts": [
+    {
+      "post_id": 425,
+      "news_id": "idx_45082",
+      "title": "MIK 레이싱, 오한솔 전임 감독 체제로 2027 시즌 eN1 클래스 전격 재편",
+      "slug": "mik-racing-2027-season-oh-han-sol-director",
+      "url": "https://car.shop-danawa.co.kr/?p=425",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45082",
+      "published_at": "2026-12-03 22:53:44"
+    },
     {
       "post_id": 424,
       "news_id": "news_ba424a231a13",
