@@ -130,9 +130,19 @@
     "idx_45047",
     "idx_45060",
     "news_ba424a231a13",
-    "idx_45082"
+    "idx_45082",
+    "idx_45097"
   ],
   "posts": [
+    {
+      "post_id": 426,
+      "news_id": "idx_45097",
+      "title": "흔들리지 않는 근본과 미래의 해석, 8세대 렉서스 ES 시승기",
+      "slug": "lexus-es-8th-generation-review",
+      "url": "https://car.shop-danawa.co.kr/?p=426",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45097",
+      "published_at": "2026-12-04 12:06:29"
+    },
     {
       "post_id": 425,
       "news_id": "idx_45082",
