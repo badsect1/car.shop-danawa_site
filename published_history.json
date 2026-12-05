@@ -132,9 +132,19 @@
     "news_ba424a231a13",
     "idx_45082",
     "idx_45097",
-    "idx_45096"
+    "idx_45096",
+    "idx_45094"
   ],
   "posts": [
+    {
+      "post_id": 428,
+      "news_id": "idx_45094",
+      "title": "국내 유일 KARA 공인 내구레이스, 2026 인제 GT 마스터즈 5개 부문 시즌 챔피언 확정",
+      "slug": "2026-inje-gt-masters-season-champions",
+      "url": "https://car.shop-danawa.co.kr/?p=428",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45094",
+      "published_at": "2026-12-05 17:37:24"
+    },
     {
       "post_id": 427,
       "news_id": "idx_45096",
