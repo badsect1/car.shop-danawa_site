@@ -133,9 +133,19 @@
     "idx_45082",
     "idx_45097",
     "idx_45096",
-    "idx_45094"
+    "idx_45094",
+    "idx_45089"
   ],
   "posts": [
+    {
+      "post_id": 429,
+      "news_id": "idx_45089",
+      "title": "마세라티 윈터 페스타 개최, 이탈리안 럭셔리와 미식을 오감으로 즐기다",
+      "slug": "maserati-winter-festa-2024",
+      "url": "https://car.shop-danawa.co.kr/?p=429",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45089",
+      "published_at": "2026-12-06 04:54:24"
+    },
     {
       "post_id": 428,
       "news_id": "idx_45094",
