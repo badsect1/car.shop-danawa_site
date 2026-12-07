@@ -135,9 +135,19 @@
     "idx_45096",
     "idx_45094",
     "idx_45089",
-    "idx_45088"
+    "idx_45088",
+    "idx_602809"
   ],
   "posts": [
+    {
+      "post_id": 431,
+      "news_id": "idx_602809",
+      "title": "현대차 울산 EV공장 준공과 제네시스 GV90 탄생 비하인드",
+      "slug": "hyundai-ulsan-ev-plant-gv90-story",
+      "url": "https://car.shop-danawa.co.kr/?p=431",
+      "original_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602809",
+      "published_at": "2026-12-07 05:16:17"
+    },
     {
       "post_id": 430,
       "news_id": "idx_45088",
