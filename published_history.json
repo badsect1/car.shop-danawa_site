@@ -136,9 +136,19 @@
     "idx_45094",
     "idx_45089",
     "idx_45088",
-    "idx_602809"
+    "idx_602809",
+    "idx_45112"
   ],
   "posts": [
+    {
+      "post_id": 432,
+      "news_id": "idx_45112",
+      "title": "팬들이 직접 만든 M2부터 40주년 M3까지, BMW 12월 한정판 7종 전격 출시",
+      "slug": "bmw-korea-online-edition-december-m2-m3-40th-5series",
+      "url": "https://car.shop-danawa.co.kr/?p=432",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45112",
+      "published_at": "2026-12-07 22:21:43"
+    },
     {
       "post_id": 431,
       "news_id": "idx_602809",
