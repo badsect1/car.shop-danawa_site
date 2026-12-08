@@ -137,9 +137,19 @@
     "idx_45089",
     "idx_45088",
     "idx_602809",
-    "idx_45112"
+    "idx_45112",
+    "idx_45098"
   ],
   "posts": [
+    {
+      "post_id": 433,
+      "news_id": "idx_45098",
+      "title": "지구 883바퀴를 달렸다! 현대차그룹 캘리포니아 시험장 누적 테스트 3,540만km 돌파의 의미",
+      "slug": "hyundai-motor-group-california-proving-ground-35m-km",
+      "url": "https://car.shop-danawa.co.kr/?p=433",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45098",
+      "published_at": "2026-12-08 09:04:05"
+    },
     {
       "post_id": 432,
       "news_id": "idx_45112",
