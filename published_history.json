@@ -138,9 +138,19 @@
     "idx_45088",
     "idx_602809",
     "idx_45112",
-    "idx_45098"
+    "idx_45098",
+    "idx_45114"
   ],
   "posts": [
+    {
+      "post_id": 434,
+      "news_id": "idx_45114",
+      "title": "현대차그룹 PV5 WAV 기술 영상 'The Moving Room', 국내 어워드 2관왕 쾌거",
+      "slug": "hyundai-the-moving-room-awards-2026",
+      "url": "https://car.shop-danawa.co.kr/?p=434",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45114",
+      "published_at": "2026-12-09 08:38:20"
+    },
     {
       "post_id": 433,
       "news_id": "idx_45098",
