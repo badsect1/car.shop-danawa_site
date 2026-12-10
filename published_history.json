@@ -140,9 +140,19 @@
     "idx_45112",
     "idx_45098",
     "idx_45114",
-    "idx_45117"
+    "idx_45117",
+    "idx_45122"
   ],
   "posts": [
+    {
+      "post_id": 436,
+      "news_id": "idx_45122",
+      "title": "현대차, 3년 만의 파격 변화 '더 뉴 싼타페' 디자인 최초 공개... 무엇이 달라졌나?",
+      "slug": "the-new-santa-fe-design-unveiled",
+      "url": "https://car.shop-danawa.co.kr/?p=436",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45122",
+      "published_at": "2026-12-10 12:07:17"
+    },
     {
       "post_id": 435,
       "news_id": "idx_45117",
