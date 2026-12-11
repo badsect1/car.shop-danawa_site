@@ -141,9 +141,19 @@
     "idx_45098",
     "idx_45114",
     "idx_45117",
-    "idx_45122"
+    "idx_45122",
+    "idx_45136"
   ],
   "posts": [
+    {
+      "post_id": 437,
+      "news_id": "idx_45136",
+      "title": "아우디 코리아, 배우 박진영 새로운 브랜드 홍보대사로 발탁… '기술을 통한 진보' 전한다",
+      "slug": "audi-korea-selects-actor-park-jin-young-as-brand-ambassador",
+      "url": "https://car.shop-danawa.co.kr/?p=437",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45136",
+      "published_at": "2026-12-11 12:52:28"
+    },
     {
       "post_id": 436,
       "news_id": "idx_45122",
