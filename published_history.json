@@ -142,9 +142,19 @@
     "idx_45114",
     "idx_45117",
     "idx_45122",
-    "idx_45136"
+    "idx_45136",
+    "idx_45135"
   ],
   "posts": [
+    {
+      "post_id": 438,
+      "news_id": "idx_45135",
+      "title": "한국앤컴퍼니그룹, '차량나눔 2.0'으로 이동 취약계층에 전기차 기증 및 경제적 자립 지원",
+      "slug": "hankook-company-group-ev-donation-mobility-cs",
+      "url": "https://car.shop-danawa.co.kr/?p=438",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45135",
+      "published_at": "2026-12-13 10:52:10"
+    },
     {
       "post_id": 437,
       "news_id": "idx_45136",
