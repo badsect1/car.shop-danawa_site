@@ -143,9 +143,19 @@
     "idx_45117",
     "idx_45122",
     "idx_45136",
-    "idx_45135"
+    "idx_45135",
+    "idx_45161"
   ],
   "posts": [
+    {
+      "post_id": 439,
+      "news_id": "idx_45161",
+      "title": "페이스리프트 맞아? '더 뉴 싼타페' 최초 공개! 차세대 하이브리드부터 플레오스 AI까지 총정리",
+      "slug": "the-new-santa-fe-facelift-hybrid-specs",
+      "url": "https://car.shop-danawa.co.kr/?p=439",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45161",
+      "published_at": "2026-12-16 10:39:00"
+    },
     {
       "post_id": 438,
       "news_id": "idx_45135",
