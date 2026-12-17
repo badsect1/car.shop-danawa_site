@@ -144,9 +144,19 @@
     "idx_45122",
     "idx_45136",
     "idx_45135",
-    "idx_45161"
+    "idx_45161",
+    "idx_45169"
   ],
   "posts": [
+    {
+      "post_id": 440,
+      "news_id": "idx_45169",
+      "title": "메르세데스-벤츠 코리아, 인천공항에 국내 최초 상설 '에어포트 스튜디오' 개관",
+      "slug": "mercedes-benz-airport-studio-incheon-airport",
+      "url": "https://car.shop-danawa.co.kr/?p=440",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45169",
+      "published_at": "2026-12-17 03:56:39"
+    },
     {
       "post_id": 439,
       "news_id": "idx_45161",
