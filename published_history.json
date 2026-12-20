@@ -148,9 +148,19 @@
     "idx_45169",
     "idx_45173",
     "idx_45185",
-    "idx_45152"
+    "idx_45152",
+    "idx_45180"
   ],
   "posts": [
+    {
+      "post_id": 444,
+      "news_id": "idx_45180",
+      "title": "현대 더 뉴 싼타페 계약 본격 개시, 3,856만 원부터 시작하는 압도적 상품성",
+      "slug": "the-new-santa-fe-official-contract-launch",
+      "url": "https://car.shop-danawa.co.kr/?p=444",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45180",
+      "published_at": "2026-12-20 14:58:39"
+    },
     {
       "post_id": 443,
       "news_id": "idx_45152",
