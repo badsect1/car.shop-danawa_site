@@ -149,9 +149,19 @@
     "idx_45173",
     "idx_45185",
     "idx_45152",
-    "idx_45180"
+    "idx_45180",
+    "idx_45150"
   ],
   "posts": [
+    {
+      "post_id": 445,
+      "news_id": "idx_45150",
+      "title": "연말 중고차 살까 말까? 엔카가 공개한 12월 인기 모델 시세 전격 분석",
+      "slug": "encar-december-2026-used-car-price-trend",
+      "url": "https://car.shop-danawa.co.kr/?p=445",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45150",
+      "published_at": "2026-12-21 03:11:22"
+    },
     {
       "post_id": 444,
       "news_id": "idx_45180",
