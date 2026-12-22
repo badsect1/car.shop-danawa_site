@@ -150,9 +150,19 @@
     "idx_45185",
     "idx_45152",
     "idx_45180",
-    "idx_45150"
+    "idx_45150",
+    "idx_45190"
   ],
   "posts": [
+    {
+      "post_id": 446,
+      "news_id": "idx_45190",
+      "title": "1회 충전으로 1,130km 달린다! 현대차, 국내 최초 '일렉시티 수소전기 저상 광역버스' 전격 출시",
+      "slug": "hyundai-elec-city-hydrogen-fcev-intercity-bus",
+      "url": "https://car.shop-danawa.co.kr/?p=446",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45190",
+      "published_at": "2026-12-22 04:54:50"
+    },
     {
       "post_id": 445,
       "news_id": "idx_45150",
