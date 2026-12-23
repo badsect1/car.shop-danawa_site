@@ -151,9 +151,19 @@
     "idx_45152",
     "idx_45180",
     "idx_45150",
-    "idx_45190"
+    "idx_45190",
+    "idx_45195"
   ],
   "posts": [
+    {
+      "post_id": 447,
+      "news_id": "idx_45195",
+      "title": "프리미엄 드라이빙의 숨은 공신, 제네시스 GV80 하이브리드와 모빌 윤활 기술의 만남",
+      "slug": "genesis-gv80-hybrid-mobil-synthetic-gear-oil",
+      "url": "https://car.shop-danawa.co.kr/?p=447",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45195",
+      "published_at": "2026-12-23 04:03:44"
+    },
     {
       "post_id": 446,
       "news_id": "idx_45190",
