@@ -153,9 +153,19 @@
     "idx_45150",
     "idx_45190",
     "idx_45195",
-    "idx_45211"
+    "idx_45211",
+    "idx_45214"
   ],
   "posts": [
+    {
+      "post_id": 449,
+      "news_id": "idx_45214",
+      "title": "전기차 충전 스트레스 끝? 채비, 버튼 하나로 3분 만에 복구하는 '트리플 리셋' 특허 등록",
+      "slug": "chaevi-triple-reset-patent-ev-charger",
+      "url": "https://car.shop-danawa.co.kr/?p=449",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45214",
+      "published_at": "2026-12-24 04:11:04"
+    },
     {
       "post_id": 448,
       "news_id": "idx_45211",
