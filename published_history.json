@@ -154,9 +154,19 @@
     "idx_45190",
     "idx_45195",
     "idx_45211",
-    "idx_45214"
+    "idx_45214",
+    "idx_45223"
   ],
   "posts": [
+    {
+      "post_id": 450,
+      "news_id": "idx_45223",
+      "title": "전 세계 하이퍼카가 한자리에, 2026 보소사이(Bosozai) 마가리가와 서킷 직구 관람기",
+      "slug": "bosozai-2026-magarigawa-circuit-hypercar",
+      "url": "https://car.shop-danawa.co.kr/?p=450",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45223",
+      "published_at": "2026-12-24 16:00:34"
+    },
     {
       "post_id": 449,
       "news_id": "idx_45214",
