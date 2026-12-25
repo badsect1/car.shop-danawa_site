@@ -155,9 +155,19 @@
     "idx_45195",
     "idx_45211",
     "idx_45214",
-    "idx_45223"
+    "idx_45223",
+    "idx_45220"
   ],
   "posts": [
+    {
+      "post_id": 451,
+      "news_id": "idx_45220",
+      "title": "현대차그룹, 개발자 콘퍼런스 'Pleos 27' 개최… SDV·자율주행 미래 기술 전격 공개",
+      "slug": "hyundai-motor-group-pleos-27-developer-conference",
+      "url": "https://car.shop-danawa.co.kr/?p=451",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45220",
+      "published_at": "2026-12-25 03:54:32"
+    },
     {
       "post_id": 450,
       "news_id": "idx_45223",
