@@ -157,9 +157,19 @@
     "idx_45214",
     "idx_45223",
     "idx_45220",
-    "idx_45217"
+    "idx_45217",
+    "idx_45222"
   ],
   "posts": [
+    {
+      "post_id": 453,
+      "news_id": "idx_45222",
+      "title": "2026 중고차 시장 결산: 기아 카니발 4세대와 벤츠 E-클래스가 거래량 1위 차지한 이유는?",
+      "slug": "2026-used-car-market-trend-carnival-e-class",
+      "url": "https://car.shop-danawa.co.kr/?p=453",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45222",
+      "published_at": "2026-12-26 03:52:46"
+    },
     {
       "post_id": 452,
       "news_id": "idx_45217",
