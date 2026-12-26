@@ -158,9 +158,19 @@
     "idx_45223",
     "idx_45220",
     "idx_45217",
-    "idx_45222"
+    "idx_45222",
+    "idx_45221"
   ],
   "posts": [
+    {
+      "post_id": 454,
+      "news_id": "idx_45221",
+      "title": "재규어 TCS 레이싱, 차세대 모터스포츠 인재 육성 위한 아카데미 출범",
+      "slug": "jaguar-tcs-racing-academy-launch",
+      "url": "https://car.shop-danawa.co.kr/?p=454",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45221",
+      "published_at": "2026-12-26 15:25:28"
+    },
     {
       "post_id": 453,
       "news_id": "idx_45222",
