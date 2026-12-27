@@ -160,9 +160,19 @@
     "idx_45217",
     "idx_45222",
     "idx_45221",
-    "idx_603251"
+    "idx_603251",
+    "idx_603252"
   ],
   "posts": [
+    {
+      "post_id": 456,
+      "news_id": "idx_603252",
+      "title": "3조 7천억 잠실 마이스 사업 본격 가동! 3만 석 돔구장과 대형 컨벤션 2032년 완공 목표",
+      "slug": "jamsil-mice-development-dome-stadium-construction-2032",
+      "url": "https://car.shop-danawa.co.kr/?p=456",
+      "original_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603252",
+      "published_at": "2026-12-27 15:49:13"
+    },
     {
       "post_id": 455,
       "news_id": "idx_603251",
