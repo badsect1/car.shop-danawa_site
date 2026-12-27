@@ -159,9 +159,19 @@
     "idx_45220",
     "idx_45217",
     "idx_45222",
-    "idx_45221"
+    "idx_45221",
+    "idx_603251"
   ],
   "posts": [
+    {
+      "post_id": 455,
+      "news_id": "idx_603251",
+      "title": "350만 대 히트펌프 시장 격돌… 삼성전자 vs LG전자, 냉난방 전기화 신제품 경쟁",
+      "slug": "samsung-lg-heat-pump-market-competition",
+      "url": "https://car.shop-danawa.co.kr/?p=455",
+      "original_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603251",
+      "published_at": "2026-12-27 03:30:16"
+    },
     {
       "post_id": 454,
       "news_id": "idx_45221",
