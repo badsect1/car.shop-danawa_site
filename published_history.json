@@ -162,9 +162,19 @@
     "idx_45221",
     "idx_603251",
     "idx_603252",
-    "idx_603258"
+    "idx_603258",
+    "idx_45230"
   ],
   "posts": [
+    {
+      "post_id": 458,
+      "news_id": "idx_45230",
+      "title": "현대차그룹, 미국 IIHS 3년 연속 최다 수상의 영예… 강화된 기준도 뚫었다",
+      "slug": "hyundai-motor-group-iihs-top-safety-pick-3-consecutive-years",
+      "url": "https://car.shop-danawa.co.kr/?p=458",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45230",
+      "published_at": "2026-12-28 19:37:18"
+    },
     {
       "post_id": 457,
       "news_id": "idx_603258",
