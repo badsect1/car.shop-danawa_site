@@ -164,9 +164,19 @@
     "idx_603252",
     "idx_603258",
     "idx_45230",
-    "idx_45226"
+    "idx_45226",
+    "idx_45234"
   ],
   "posts": [
+    {
+      "post_id": 460,
+      "news_id": "idx_45234",
+      "title": "볼보 플래그십 전기차 ES90 스탠다드 서스펜션 출시… 300만 원 할인으로 더 합리적",
+      "slug": "volvo-es90-standard-suspension-launch-price-discount",
+      "url": "https://car.shop-danawa.co.kr/?p=460",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45234",
+      "published_at": "2026-12-29 16:53:27"
+    },
     {
       "post_id": 459,
       "news_id": "idx_45226",
