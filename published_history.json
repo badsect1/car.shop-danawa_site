@@ -168,9 +168,19 @@
     "idx_45234",
     "idx_45236",
     "idx_45239",
-    "idx_45238"
+    "idx_45238",
+    "idx_45241"
   ],
   "posts": [
+    {
+      "post_id": 464,
+      "news_id": "idx_45241",
+      "title": "현대차 넥쏘, 1회 충전으로 1,468km 달렸다… 기네스 세계 신기록 달성",
+      "slug": "hyundai-nexo-guinness-world-record-hydrogen",
+      "url": "https://car.shop-danawa.co.kr/?p=464",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45241",
+      "published_at": "2026-12-31 16:54:12"
+    },
     {
       "post_id": 463,
       "news_id": "idx_45238",
