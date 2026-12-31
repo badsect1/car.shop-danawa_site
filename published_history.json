@@ -167,9 +167,19 @@
     "idx_45226",
     "idx_45234",
     "idx_45236",
-    "idx_45239"
+    "idx_45239",
+    "idx_45238"
   ],
   "posts": [
+    {
+      "post_id": 463,
+      "news_id": "idx_45238",
+      "title": "모터그래프 선정 '2026 올해의 차' 10대 공개… BMW iX3부터 벤츠 S클래스까지",
+      "slug": "motorgraph-2026-car-of-the-year",
+      "url": "https://car.shop-danawa.co.kr/?p=463",
+      "original_url": "https://www.motorgraph.com/news/articleView.html?idxno=45238",
+      "published_at": "2026-12-31 04:23:48"
+    },
     {
       "post_id": 462,
       "news_id": "idx_45239",
